@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vault — Private Correspondence Register</title>
+    <style>
+        :root {
+            --bg-color: #0A0A0A;
+            --text-main: #F2F2F2;
+            --text-muted: #666666;
+            --accent: #A3907E; /* Refined Warm Bronze */
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            letter-spacing: -0.02em;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 50px;
+            overflow: hidden;
+        }
+
+        header {
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            color: var(--accent);
+        }
+
+        main {
+            max-width: 520px;
+            align-self: flex-start;
+            margin-top: auto;
+            margin-bottom: auto;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 300;
+            line-height: 1.25;
+            margin-bottom: 25px;
+            letter-spacing: -0.03em;
+        }
+
+        h1 span {
+            color: var(--text-muted);
+        }
+
+        p {
+            font-size: 0.95rem;
+            line-height: 1.65;
+            color: var(--text-muted);
+            margin-bottom: 45px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            padding: 16px 32px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            text-decoration: none;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+       }
+
+        .cta-btn:hover {
+            border-color: var(--text-main);
+            background-color: var(--text-main);
+            color: var(--bg-color);
+            cursor: pointer;
+        }
+
+        /* --- Custom Modal Styling --- */
+        dialog {
+            background-color: #111111;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            padding: 40px;
+            max-width: 450px;
+            width: 90%;
+            margin: auto;
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+        }
+
+        /* Backdrop dimming effect */
+        dialog::backdrop {
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(4px);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .modal-header h2 {
+            font-size: 1.1rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent);
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .close-btn:hover {
+            color: var(--text-main);
+        }
+
+        /* Form Inputs */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group input, 
+        .form-group textarea {
+            width: 100%;
+            background-color: #161616;
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            padding: 14px;
+            font-size: 0.9rem;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus, 
+        .form-group textarea:focus {
+            border-color: var(--accent);
+        }
+
+        .form-group textarea {
+            resize: none;
+        }
+
+        .modal-submit {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+            border-top: 1px solid #151515;
+            padding-top: 25px;
+        }
+
+        .allocation {
+            color: var(--accent);
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 30px; }
+            h1 { font-size: 1.9rem; }
+            footer { flex-direction: column; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        [askaquaker.org]
+    </header>
+
+    <main>
+        <h1>
+            An address for the few.<br>
+            <span>Unmistakable identity, absolute discretion.</span>
+        </h1>
+        
+        <p>
+<noscript>Your correspondence is your digital signature. Unlike mass-market networks built for public extraction, automated profiling, and AI data harvesting, this environment operates strictly as a closed, independent gateway. To protect network reputation and ensure flawless deliverability, a strictly limited register is maintained on this domain, operating exclusively as a private system unaffiliated with any corporate or public organization. Unsolicited registration requests are automatically rejected to maintain network reputation.</noscript>
+<script>
+  const openingSentence = "Your correspondence is your digital signature.";
+  const closingSentence = "Unsolicited registration requests are automatically rejected to maintain network reputation.";
+
+  const middleSections = [
+    "Unlike mass-market networks built for public extraction, automated profiling, and AI data harvesting, this environment operates strictly as a closed, independent gateway. To protect network reputation and ensure flawless deliverability, a strictly limited register is maintained on this domain, operating exclusively as a private system unaffiliated with any corporate or public organization.",
+    
+    "This environment operates as a closed, independent register for Quakers seeking private, reliable communication free from corporate extraction and automated profiling. To maintain domain integrity and discretion, an introduction requires a letter affirming membership from a Monthly Meeting. A strictly limited register is maintained to ensure flawless deliverability, protecting this independent, unaffiliated initiative and forum for Quaker exploration.",
+    
+    "The surveillance capitalism model that dominates modern communication platforms is rejected here. This environment exists to serve authentic correspondence between trusted individuals, shielded from algorithmic interference, data mining, and commercial exploitation. Unaffiliated with any corporate or public organization, every message remains confidential and protected from third-party access."
+  ];
+
+  const randomIndex = Math.floor(Math.random() * middleSections.length);
+  const middle = middleSections[randomIndex];
+  document.querySelector('p').textContent = `${openingSentence} ${middle} ${closingSentence}`;
+</script>
+        </p>
+
+        <!-- Trigger Button -->
+        <button type="button" class="cta-btn" onclick="document.getElementById('vaultModal').showModal()">
+            Inquire for Entry
+        </button>
+    </main>
+
+    <!-- Native Popup Dialog -->
+    <dialog id="vaultModal">
+        <div class="modal-header">
+            <h2>Inquire for Entry</h2>
+            <button type="button" class="close-btn" onclick="document.getElementById('vaultModal').close()">&times;</button>
+        </div>
+
+        <!-- Web3Forms Contact Form -->
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="0d145f5a-2fad-417f-ab6e-9f71ec61ab2e">
+            <input type="hidden" name="botcheck" class="botcheck" style="display: none;">
+
+            <div class="form-group">
+                
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" required placeholder="Digital Mail / Email">
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="4" required placeholder="Nature of inquiry..."></textarea>
+            </div>
+
+            <button type="submit" class="cta-btn modal-submit">Transmit Request</button>
+        </form>
+    </dialog>
+
+    <footer>
+        <div>By Private Invitation Only</div>
+        <div class="allocation">Current Status: Allocation Ledger Full (Waitlist Only)</div>
+    </footer>
+
+</body>
+</html>
